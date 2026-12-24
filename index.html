@@ -1,0 +1,104 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1"><title>BZ_F15 • Minecraft Developer</title>
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth;background:#080d16;color:#f4f7ff;font:16px Arial,sans-serif}body{margin:auto;max-width:1180px;padding:0 5%}header,nav,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:24px}header{height:90px;border-bottom:1px solid #202939}b{font:bold 22px monospace}i,small,em{color:#60efbf;font-style:normal}a,button{color:inherit;text-decoration:none;cursor:pointer;font:inherit}nav{font-size:14px;color:#bbc6d9}a:hover{color:#60efbf}button,.cta{background:#111b2a;border:1px solid #304056;padding:13px 19px;border-radius:9px;font-size:14px;font-weight:bold;display:inline-block}button:hover{border-color:#60efbf}.cta{background:#60efbf;color:#061813;border-color:transparent;margin-right:8px}.cta:hover{background:white;color:#081523}main{display:grid;grid-template-columns:1fr 1fr;align-items:center;padding:42px 0}svg{width:100%;background:radial-gradient(closest-side,#173347,transparent)}small{font: bold 12px monospace;letter-spacing:2px}h1{font-size:clamp(68px,8vw,110px);letter-spacing:-.065em;margin:14px 0 6px}h2{font-size:30px;letter-spacing:-1px;margin:10px 0 20px}p,article,footer{color:#acb9ce;line-height:1.7}p{max-width:405px;margin:16px 0 28px}section,footer{padding:36px 0;border-top:1px solid #202939}article{white-space:pre-wrap;overflow-wrap:anywhere}span{display:inline-block;background:#121f2d;border:1px solid #263749;padding:9px 16px;border-radius:7px;margin:0 8px 8px 0;color:#e6f1ff}dialog{background:#101927;color:white;border:1px solid #344351;border-radius:18px;width:min(500px,94%);padding:28px}dialog::backdrop{background:#030914cc}textarea{display:block;width:100%;background:#080d16;color:white;border:1px solid #344351;padding:12px;margin:8px 0 14px;font:inherit;border-radius:6px}footer{font-size:14px}@media(max-width:760px){nav{display:none}main{grid-template-columns:1fr;padding-bottom:0}svg{max-width:400px;margin:auto}h2{font-size:24px}header{height:74px}.row{gap:6px}button,.cta{padding:12px}}
+
+#projects article{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,245px),1fr));gap:16px}
+.card{padding:23px;background:linear-gradient(140deg,#142333,#0e1624);border:1px solid #25364a;border-radius:14px;font-size:15px}
+.card strong,#experience strong{display:block;color:#f5f8ff;font-size:21px;line-height:1.35;margin:16px 0 12px}
+#experience article{border-left:3px solid #60efbf;padding-left:21px;max-width:780px}
+#projects aside{grid-column:1/-1;font-size:14px}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,245px),1fr));gap:15px}
+details{padding:18px 0;border-bottom:1px solid #25364a;color:#bccbdd;line-height:1.6}summary{cursor:pointer;color:white;font-weight:bold}
+output{display:block;color:#60efbf;font:15px monospace;min-height:54px;padding:14px 0}
+progress{width:100%;accent-color:#60efbf}button:disabled{opacity:.5;cursor:default}
+#log{font:14px/1.7 monospace;white-space:pre-wrap;background:#050a12;color:#83f6cd;padding:18px;border-radius:9px;min-height:85px}
+@media(max-width:960px){nav{display:none}}
+</style>
+<header><b><i>&lt;/&gt;</i> BZ_F15</b><nav><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#lab">Demos</a><a href="#workflow">Workflow</a></nav><a href="#contact">Contact ↗</a></header>
+<main><div><small>◆ &nbsp; DEVELOPER PORTFOLIO</small><h1>BZ<i>_</i>F15</h1><h2>Minecraft Server Developer</h2><p id=bio></p><a class=cta href="#experience">My experience ↓</a><button onclick="copyTag(this)">6d_j &nbsp; ⧉</button></div><svg viewBox="0 0 500 460" role=img aria-label="Floating voxel island with pine trees and a glowing portal"></svg></main>
+<section id=skills><small>01 / TOOLKIT</small><h2>Skills</h2><article></article></section>
+<section id=experience><small>02 / BACKGROUND</small><h2>Experience</h2><article></article></section>
+<section id=projects><small>03 / WORK</small><h2>Projects</h2><article></article></section>
+
+<section id=lab><small>04 / INTERACTIVE DEMO</small><h2>From quest to checkout</h2>
+<p>Try a sample player session. These browser simulations illustrate the plugin concepts using fictional items and prices.</p>
+<div class=grid><div class=card><small>01 / QUEST</small><strong>Crystal collector</strong>Collect three crystals to earn 30 shards.<output id=count></output><progress id=meter max=3 value=0></progress><br><br><button id=collect>Collect crystal</button></div>
+<div class=card><small>02 / SHOP</small><strong>Shard exchange</strong>Trade 20 shards for a dungeon key.<output id=wallet></output><button id=buy>Buy key · 20</button></div>
+<div class=card><small>03 / BRIDGE</small><strong>Staff feed</strong>Sample Discord event log<div id=log aria-live=polite></div><button id=reset>Restart demo</button></div></div></section>
+<section id=fit><small>05 / SERVER TYPES</small><h2>Ideas for your server</h2><div class=grid>
+<div class=card><small>SURVIVAL</small><strong>Weekly challenges</strong>Give players a choice of farming, mining, or exploration goals. Cap weekly rewards to keep the economy balanced.</div>
+<div class=card><small>SKYBLOCK</small><strong>Island milestones</strong>Reward island progress with shards that teammates can spend on shared upgrades.</div>
+<div class=card><small>PRISON</small><strong>Mine progression</strong>Connect mining milestones to shop unlocks and flag unusual reward activity for staff review.</div>
+<div class=card><small>NETWORKS</small><strong>Staff visibility</strong>Label Discord events by server and route alerts separately from routine activity.</div></div></section>
+<section id=workflow><small>06 / WORKFLOW</small><h2>How I’d approach a new feature</h2>
+<details open><summary>01 &nbsp; Define the player experience</summary>Start with one player action and its expected result. For a repeatable quest, agree on the objective, reward, reset time, and eligibility rules.</details>
+<details><summary>02 &nbsp; Review the existing setup</summary>Check the server version, installed plugins, permissions, and economy provider. Identify where balances and quest progress are stored before changing anything.</details>
+<details><summary>03 &nbsp; Test edge cases</summary>Try a full inventory, insufficient funds, a double click, and a disconnect during checkout. Verify that each successful purchase charges once and delivers one item.</details>
+<details><summary>04 &nbsp; Prepare a release</summary>Test on a separate server, back up the current configuration, and prepare rollback instructions. Give staff a short checklist for verifying the update.</details></section>
+<section><small>07 / COLLABORATION</small><h2>Starting a conversation</h2>
+<details><summary>What should I include in a project brief?</summary>Send the game mode, server software and version, current plugins, and one example of what a player should be able to do.</details>
+<details><summary>How can we scope a trial task?</summary>Pick one small feature, such as a quest with a single reward. Agree on how to test it and what counts as complete before setting a deadline.</details>
+<details><summary>Are these original plugin downloads?</summary>The interactive example is a standalone web demo. It illustrates the gameplay flow without connecting to a live server or Discord.</details></section>
+<script>
+{
+const get=id=>document.getElementById(id)
+let n,b,k,events
+function refresh(msg){
+events.unshift(msg)
+get('log').textContent=events.slice(0,3).join('\n')
+get('count').textContent=n===3?'Complete · +30 shards':n+' / 3 crystals'
+get('meter').value=n
+get('wallet').textContent=b+' shards · '+k+(k===1?' key':' keys')
+get('buy').disabled=b<20
+get('collect').disabled=n>=3
+}
+function resetDemo(){n=b=k=0;events=[];refresh('Player joined')}
+get('collect').onclick=()=>{if(n>=3)return;n++;if(n===3)b+=30;refresh(n===3?'Quest complete · +30':'Crystal collected · '+n)}
+get('buy').onclick=()=>{if(b<20)return;b-=20;k++;refresh('Key purchased · −20')}
+get('reset').onclick=resetDemo;resetDemo()
+}
+</script>
+<section id=contact><small>08 / CONTACT</small><div class=row><h2>Get in touch</h2><button onclick="copyTag(this)">Copy username · 6d_j</button></div><a href="https://github.com/maxantl1000-beep">GitHub ↗</a></section><footer>BZ_F15 &nbsp; / &nbsp; @6d_j</footer>
+
+<script>
+let art='',seed=91,r=()=>((seed=seed*16807%2147483647)/2147483647)
+for(let j=0;j<85;j++)art+='<rect fill="#80fbd9" opacity="'+r()+'" x="'+r()*490+'" y="'+r()*420+'" width="3" height="3"/>'
+function cube(a,b,z,c,h=22){
+let x=250+(a-b)*23,y=242+(a+b)*11-z
+art+='<g transform="translate('+x+' '+y+')"><path fill="'+c+'" d="M0 -11L23 0 0 11 -23 0Z M-23 0L0 11 23 0v'+h+'l-23 11 -23 -11Z"/><path fill="#001433" opacity=".28" d="M-23 0L0 11v'+h+'l-23 -11Z"/><path fill="#000820" opacity=".55" d="M23 0L0 11v'+h+'l23 -11Z"/></g>'
+}
+for(let a=-3;a<=3;a++)for(let b=-3;b<=3;b++){
+if(a*a+b*b>14)continue
+for(let k=Math.floor(5-Math.hypot(a,b)+r()*2);k>0;k--)cube(a,b,-k*22,['#435579','#354461','#506281'][Math.floor(r()*3)])
+cube(a,b,0,r()>.4?'#45ce97':'#68e3aa')
+}
+function tree(a,b,z){cube(a,b,z,'#936249',z);for(let j=0;j<3;j++){if(!j)for(let x=-1;x<=1;x++)for(let y=-1;y<=1;y++)if(!x||!y)cube(a+x,b+y,z+20,'#168471');cube(a,b,z+20+j*23,['#18937b','#25b88d','#53dfad'][j],24)}}
+tree(-3,0,65);tree(0,-3,45)
+for(let a=-2;a<=2;a++)for(let k=1;k<=6;k++)cube(a,0,k*22,Math.abs(a)==2||k==6||k==1?(r()>.5?'#554883':'#403969'):['#965aff','#bb85ff','#8351ed'][Math.floor(r()*3)])
+tree(2,2,28);cube(-6,1,12,'#55d4ae');cube(6,-1,-15,'#687fa2');cube(5,-2,48,'#54e4bb')
+document.querySelector('svg').innerHTML=art
+async function copyTag(el){let old=el.innerText;try{await navigator.clipboard.writeText('6d_j');el.innerText='Copied!';setTimeout(()=>el.innerText=old,1600)}catch{prompt('Copy username','6d_j')}}
+</script>
+<script id=editor>
+let data=["I develop Minecraft plugins for player progression, in-game shops, and Discord integration. I’ve worked on RixelMC Network. I’m open to developer roles with Minecraft servers and networks.","Plugin development, Server configuration, Quest systems, Item shops, Shard economies, Discord integration, Event logging","RixelMC Network\nMinecraft Server Developer\n\nMy work spans both gameplay and server operations. I’ve developed multiple plugins covering what players do in-game, from completing quests to spending shards, and how staff follow server activity through Discord.","Quests Configuration\nI built a plugin for configuring quests, including the objectives players work toward and the rewards they earn.\n\nShop | Item & Shard Shop\nI developed an item shop and a shard shop so players can browse items and spend shards in-game.\n\nAdvanced Discord Minecraft Bridge Logger\nI created a logging plugin that sends Minecraft activity to Discord so staff can follow server events without logging into the game.\n\nEarlier projects\nThe files for my other plugins were deleted, so only selected projects are listed here."]
+function render(){
+bio.textContent=data[0]
+document.querySelectorAll('article').forEach((el,i)=>{
+el.textContent=data[i+1].trim()||['Skills will be listed here.','Experience details coming soon.','Projects coming soon.'][i]
+if(i===1&&data[2].trim()){
+let [title,...body]=data[2].split('\n'),name=document.createElement('strong');name.textContent=title;el.replaceChildren(name,body.join('\n'))
+}
+if(i===2&&data[3].trim()){
+el.replaceChildren()
+data[3].trim().split(/\n\s*\n/).forEach((block,j)=>{
+let [title,...body]=block.split('\n'),note=title==='Earlier projects',card=document.createElement(note?'aside':'div')
+if(!note){card.className='card';let label=document.createElement('small'),name=document.createElement('strong');label.textContent='PLUGIN / '+String(j+1).padStart(2,'0');name.textContent=title;card.append(label,name)}
+card.append(body.join('\n'));el.append(card)
+})
+}
+if(!i&&data[1].trim()){el.replaceChildren();for(let v of data[1].split(',')){if(v.trim()){let s=document.createElement('span');s.textContent=v.trim();el.append(s)}}}
+})
+}
+render()
+</script></html>
